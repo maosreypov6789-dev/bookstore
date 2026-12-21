@@ -20,7 +20,7 @@ defineEmits(['toggle-cart'])
       </a>
 
       <!-- Navigation -->
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600">
+      <nav class="hidden md:flex items-center gap-8 text-lg font-medium text-stone-600">
         <a href="#" class="hover:text-amber-700">Home</a>
         <a href="#books" class="hover:text-amber-700">Books</a>
         <a href="#about" class="hover:text-amber-700">About</a>

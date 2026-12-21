@@ -1,3 +1,15 @@
+Technologies Used
+
+    Vue.js 3
+
+    Vite
+
+    JavaScript
+
+    Tailwind CSS
+
+    HTML
+
 Before running this project, make sure you have installed:
 
     Node.js (version 20 or higher)
